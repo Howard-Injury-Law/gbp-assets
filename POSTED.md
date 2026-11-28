@@ -13,3 +13,4 @@
 | 2026-11-23 | Car Accidents | 25 | How Nevada Car Accident Law Differs From California | 4068487283597920688 |
 | 2026-11-25 | Car Accidents | 26 | How Long After a Car Accident Can You Sue in Nevada? | 5309230722359278313 |
 | 2026-11-27 | Car Accidents | 27 | How Fault Is Determined in a Nevada Car Accident | 5292648192099265322 |
+| 2026-11-28 | (area) | - | Injured in North Las Vegas? | 6155174113979533064 |
