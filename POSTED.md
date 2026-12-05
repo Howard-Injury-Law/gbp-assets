@@ -17,3 +17,4 @@
 | 2026-11-30 | Car Accidents | 28 | What Steps to Take to File an Auto Accident Claim? | 4879356449664831551 |
 | 2026-12-02 | Car Accidents | 29 | Can You Sue Someone for Driving Without a License? | 3413754860200445626 |
 | 2026-12-04 | Car Accidents | 30 | How Long Does a Car Accident Settlement Take in Nevada? | 6045365239629292350 |
+| 2026-12-05 | (area) | - | Injured on the Las Vegas Strip? | 2962397352966341751 |
