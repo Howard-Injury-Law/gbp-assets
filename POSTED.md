@@ -18,3 +18,4 @@
 | 2026-12-02 | Car Accidents | 29 | Can You Sue Someone for Driving Without a License? | 3413754860200445626 |
 | 2026-12-04 | Car Accidents | 30 | How Long Does a Car Accident Settlement Take in Nevada? | 6045365239629292350 |
 | 2026-12-05 | (area) | - | Injured on the Las Vegas Strip? | 2962397352966341751 |
+| 2026-12-07 | Car Accidents | 31 | Is It Worth Suing an Uninsured Driver in Nevada? | 5969369815295036538 |
