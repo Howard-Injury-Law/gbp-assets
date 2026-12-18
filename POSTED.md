@@ -24,3 +24,4 @@
 | 2026-12-12 | (area) | - | Injured in Boulder City? | 6375091009330134328 |
 | 2026-12-14 | Car Accidents | 34 | How Do Car Accident Lawyers Get Paid in Nevada? | 4488903114893662555 |
 | 2026-12-16 | Car Accidents | 35 | How Does a Car Accident Lawsuit Work in Nevada? | 379877052833708167 |
+| 2026-12-18 | Car Accidents | 36 | Car Accident Claim Lawyer For Out-Of-State Accidents | 1830314221796861778 |
