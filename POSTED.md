@@ -32,3 +32,4 @@
 | 2026-12-26 | (area) | - | Injured in Laughlin? | 66665892889567620 |
 | 2026-12-28 | Car Accidents | 40 | Disputed Liability Car Accident Claims in Las Vegas | 4869736677611732090 |
 | 2026-12-30 | Car Accidents | 43 | Whiplash Injury Car Accident Lawyer Las Vegas | 8464505889284034367 |
+| 2027-01-01 | Car Accidents | 44 | Back Injury After a Car Accident in Las Vegas | 5188767483756544759 |
